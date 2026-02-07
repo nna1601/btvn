@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện web</title>
+    <style>
+body {
+    background-color: #e7c3df;
+    overflow:scroll;
+    width:auto;
+    height:100vh;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: white ;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-between; 
+    margin: 0;
+}
+
+nav li {
+    flex: 1; 
+    text-align: center; 
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; 
+    display: block;
+}
+a:hover {
+    color:black
+}
+nav {
+    background-color: #a55285;
+    color: white;
+    padding: 10px;
+    /* border-bottom: 4px solid #a45092; */
+}
+
+main {
+    display: flex;
+    padding: 3px;
+    gap: 20px;
+    padding-top: 20px ;
+  
+    
+}
+
+.form-section {
+    flex: 3;
+    background-color:white ;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.image-placeholder {
+    background-color: rgb(230, 178, 199)  ;
+    padding: 50px;
+    text-align: center;
+    font-size: 16px;
+    color: #202020;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 style="color: #75083f;">Website Gián</h1>
+        <p style="color: #aa3e82; font-size: 16px;">ยินดีต้อนรับสู่โลกของแมลงสาบ!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Gián thật</a></li>
+            <li><a href="#">Gián giả</a></li>
+            <li><a href="#">Gián hoạt hình</a></li>
+            <!-- <li><a href="#">Đăng ký</a></li> -->
+        </ul>
+    </nav>
+
+    <main>
+        <section class="form-section">
+            <h2>Gián</h2>
+            <p style="color: #202020; font-size: 20px; margin: 10px 0;">Tại sao 'Gián' là 'Tiểu cường'?</p>
+            <img src="https://i.ytimg.com/vi/wqnFyyvnzhM/maxresdefault.jpg" width="800" height="400" style="display: block; margin:auto"  alt="Giánn">
+        </section>
+
+        <aside>
+            <h2>Giới thiệu</h2>
+            <img src="https://i.pinimg.com/1200x/46/55/db/4655dbcc04a7eceac504e7d938b17d85.jpg", width="300px" style="display: block; margin:auto" alt="Gián">
+            <p>chithichgiancute.com</p>
+        </aside>
+    </main>
+
+</body>
+</html>
